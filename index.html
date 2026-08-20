@@ -1,0 +1,462 @@
+<!doctype html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ArtAfrica — Artisanat & Créations Africaines d'Exception</title>
+
+  <!-- Google Fonts & Bootstrap 5.3.3 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- EN-TÊTE & NAVIGATION -->
+  <header>
+    <nav class="navbar navbar-expand-lg">
+      <div class="container">
+        <!-- Logo -->
+        <a class="navbar-brand" href="index.html">
+          <img src="images/slogan-logo/logo3.png" alt="ArtAfrica Logo" />
+          <!-- <span class="brand-text-logo">ART<span>AFRICA</span></span>-->
+        </a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMain"
+          aria-controls="navbarMain" aria-expanded="false" aria-label="Menu">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Navigation Menu -->
+        <div class="collapse navbar-collapse" id="navbarMain">
+          <ul class="navbar-nav mx-auto mb-2 mb-lg-0 gap-2">
+            <li class="nav-item">
+              <a class="nav-link active" href="index.html"><i class="bi bi-house-door"></i> Accueil</a>
+            </li>
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                <i class="bi bi-grid-fill"></i> Catalogue
+              </a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="cosmetique.html"><i class="bi bi-flower1 me-2 text-gold"></i> Cosmétique Naturelle</a></li>
+                <li><a class="dropdown-item" href="accessoires.html"><i class="bi bi-gem me-2 text-gold"></i> Accessoires & Bijoux</a></li>
+                <li><a class="dropdown-item" href="decorations.html"><i class="bi bi-lamp me-2 text-gold"></i> Décorations Intérieures</a></li>
+                <li><a class="dropdown-item" href="texttile.html"><i class="bi bi-palette me-2 text-gold"></i> Textiles & Wax</a></li>
+              </ul>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="propos.html"><i class="bi bi-info-circle"></i> À Propos</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="contact.html"><i class="bi bi-envelope"></i> Contact</a>
+            </li>
+          </ul>
+
+          <!-- Action Buttons -->
+          <div class="header-actions">
+            <a href="panier.html" class="header-btn">
+              <i class="bi bi-bag-check-fill text-gold fs-6"></i>
+              <span>Panier</span>
+              <span class="cart-badge">3</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Barre de Recherche en Direct -->
+    <div class="search-container">
+      <form class="w-100 d-flex justify-content-center" role="search">
+        <input class="form-control search-bar" type="search" placeholder="Recherchez un article, bijoux, textile, cosmétique..." aria-label="Recherche" />
+        <button class="search-btn" type="submit"><i class="bi bi-search"></i> Chercher</button>
+      </form>
+    </div>
+
+    <!-- Hero Banner (Présent sur toutes les pages) -->
+    <div class="container-fluid banner-container">
+      <section class="banner">
+        <div class="banner-left">
+          <div class="banner-text">
+            <div class="d-flex align-items-center justify-content-center gap-3 mb-3">
+              <span class="big-a">A</span>
+              <div class="text-center">
+                <div class="africa spaced">F R I C A</div>
+                <div class="line"></div>
+                <div class="art spaced">A R T</div>
+              </div>
+            </div>
+            <h1 class="text-center">L'Artisanat Africain à Portée de Clic</h1>
+            <p class="text-center">
+              Découvrez, soutenez et achetez des créations artisanales d'exception façonnées à la main par les plus grands maîtres artisans d'Afrique.
+            </p>
+            <div class="banner-cta">
+              <a href="index.html#catalogue" class="btn btn-gold"><i class="bi bi-compass me-2"></i> Explorer le Catalogue</a>
+              <a href="index.html#produits-populaires" class="btn btn-outline-gold"><i class="bi bi-fire me-2"></i> Produits Populaires</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="banner-right">
+          <img src="images/slogan-logo/slogan1.png" alt="Artisanat Africain" class="banner-img" />
+        </div>
+      </section>
+    </div>
+  </header>
+
+  <!-- CONTENU PRINCIPAL -->
+  <main>
+    <!-- SECTION CATALOGUE -->
+    <div class="container" id="catalogue">
+      <div class="section-header-wrap">
+        <h2 class="section-header-title">Nos Collections</h2>
+      </div>
+
+      <div class="row row-cols-1 row-cols-sm-2 row-cols-md-4 g-4 mt-2">
+        <!-- Collection 1: Cosmétique -->
+        <div class="col">
+          <div class="carte">
+            <span class="product-badge-tag">Beauté & Soins</span>
+            <a href="cosmetique.html">
+              <img src="images/cosmetique/cosmetique1.jpg" class="card-img-top" alt="Cosmétique Naturelle" />
+            </a>
+            <div class="card-body catalogue-card">
+              <h5 class="catalogue-title text-center">COSMÉTIQUE NATURELLE</h5>
+              <p class=" text-center fs-6 mb-0 para " >Le secret de beauté africain aux huiles et beurres purs.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Collection 2: Accessoires -->
+        <div class="col">
+          <div class="carte">
+            <span class="product-badge-tag">Bijoux & Style</span>
+            <a href="accessoires.html">
+              <img src="images/accessoires/bijoux1.jpeg" class="card-img-top" alt="Accessoires & Bijoux" />
+            </a>
+            <div class="card-body catalogue-card">
+              <h5 class="catalogue-title text-center">ACCESSOIRES</h5>
+              <p class=" text-center fs-6 mb-0">La touche de noblesse et d'élégance qui fait la différence.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Collection 3: Décoration -->
+        <div class="col">
+          <div class="carte">
+            <span class="product-badge-tag">Maison & Art</span>
+            <a href="decorations.html">
+              <img src="images/decorations/decoration1.jpg" class="card-img-top" alt="Décorations Intérieures" />
+            </a>
+            <div class="card-body catalogue-card">
+              <h5 class="catalogue-title text-center">DÉCORATION</h5>
+              <p class=" text-center fs-6 mb-0">Sublimez votre intérieur avec l'âme chaleureuse de l'Afrique.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Collection 4: Textiles -->
+        <div class="col">
+          <div class="carte">
+            <span class="product-badge-tag">Tissus & Wax</span>
+            <a href="texttile.html">
+              <img src="images/textilles/textille1.jpg" class="card-img-top" alt="Textiles Africains" />
+            </a>
+            <div class="card-body catalogue-card">
+              <h5 class="catalogue-title text-center">TEXTILES</h5>
+              <p class=" text-center fs-6 mb-0">L'élégance des tissus traditionnels et imprimés d'Afrique.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- SECTION PRODUITS POPULAIRES -->
+    <div class="container" id="produits-populaires">
+      <div class="section-header-wrap">
+        <h2 class="section-header-title">Produits Populaires</h2>
+      </div>
+
+      <div class="row row-cols-1 row-cols-sm-2 row-cols-md-4 g-4 mt-2">
+
+        <!-- Produit 1 -->
+        <div class="col">
+          <div class="carte">
+            <span class="product-badge-tag">Best Seller</span>
+            <img src="images/accessoires/bijoux2.jpg" class="card-img-top" alt="Collier Royal Filigrane Or" />
+            <div class="card-body product-card">
+              <h5 class="product-title">Collier Royal Filigrane Or</h5>
+              <div class="product-price">
+                <span class="price">Prix:</span>
+                <span class="valeur">15 000 FC</span>
+              </div>
+              <div class="origine-row">
+                <span>ORIGINE:</span>
+                <img src="images/pays/senegal.jpg" alt="Sénégal" class="flag" />
+              </div>
+              <div class="voir-ajouter">
+                <button type="button" class="btn voir"
+                  data-bs-content="Collier en or fin au design royal et traditionnel, composé de motifs circulaires sculptés avec une grande précision. Son style filigrané apporte une touche d’élégance et de prestige, idéal pour les cérémonies, mariages ou occasions haut de gamme. Une pièce qui attire le regard et valorise n’importe quelle tenue.">
+                  <i class="bi bi-eye me-1"></i> VOIR
+                </button>
+                <button type="button" class="btn ajouter">
+                  <i class="bi bi-bag-plus me-1"></i> AJOUTER
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Produit 2 -->
+        <div class="col">
+          <div class="carte">
+            <span class="product-badge-tag">100% Bio</span>
+            <img src="images/cosmetique/cosmétique2.jpg" class="card-img-top" alt="Beurre de Karité Pur" />
+            <div class="card-body product-card">
+              <h5 class="product-title">Beurre de Karité Pur</h5>
+              <div class="product-price">
+                <span class="price">Prix:</span>
+                <span class="valeur">700 FC</span>
+              </div>
+              <div class="origine-row">
+                <span>ORIGINE:</span>
+                <img src="images/pays/cod'ivoire.jpg" alt="Côte d'Ivoire" class="flag" />
+              </div>
+              <div class="voir-ajouter">
+                <button type="button" class="btn voir"
+                  data-bs-content="Beurre de karité 100% naturel, non raffiné, récolté et préparé selon les méthodes traditionnelles africaines. Sa texture riche et crémeuse nourrit intensément la peau, apaise les irritations et protège durablement contre la sécheresse. Idéal pour les soins du visage, du corps et des cheveux.">
+                  <i class="bi bi-eye me-1"></i> VOIR
+                </button>
+                <button type="button" class="btn ajouter">
+                  <i class="bi bi-bag-plus me-1"></i> AJOUTER
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Produit 3 -->
+        <div class="col">
+          <div class="carte">
+            <span class="product-badge-tag">Fait Main</span>
+            <img src="images/accessoires/bijoux10.jpg" class="card-img-top" alt="Ensemble Nature Bois" />
+            <div class="card-body product-card">
+              <h5 class="product-title">Ensemble Nature Bois</h5>
+              <div class="product-price">
+                <span class="price">Prix:</span>
+                <span class="valeur">8 000 FC</span>
+              </div>
+              <div class="origine-row">
+                <span>ORIGINE:</span>
+                <img src="images/pays/ghana.jpg" alt="Ghana" class="flag" />
+              </div>
+              <div class="voir-ajouter">
+                <button type="button" class="btn voir"
+                  data-bs-content="Ensemble de bijoux artisanaux en bois composé d’un collier multirang, d’un bracelet assorti et de grandes boucles rondes. Fabriqué à la main avec des perles naturelles, il offre un style chaleureux, authentique et élégant. Parfait pour un look ethnique, bohème ou naturel.">
+                  <i class="bi bi-eye me-1"></i> VOIR
+                </button>
+                <button type="button" class="btn ajouter">
+                  <i class="bi bi-bag-plus me-1"></i> AJOUTER
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Produit 4 -->
+        <div class="col">
+          <div class="carte">
+            <span class="product-badge-tag">Design Artisanal</span>
+            <img src="images/decorations/decoration2.jpg" class="card-img-top" alt="Suspensions Rustiques" />
+            <div class="card-body product-card">
+              <h5 class="product-title">Suspensions Rustiques en Corde</h5>
+              <div class="product-price">
+                <span class="price">Prix:</span>
+                <span class="valeur">20 000 FC</span>
+              </div>
+              <div class="origine-row">
+                <span>ORIGINE:</span>
+                <img src="images/pays/senegal.jpg" alt="Sénégal" class="flag" />
+              </div>
+              <div class="voir-ajouter">
+                <button type="button" class="btn voir"
+                  data-bs-content="Paire de suspensions artisanales en corde naturelle, offrant une lumière chaude et une ambiance chaleureuse. Leur design rustique et moderne s’intègre parfaitement dans les salons, chambres, restaurants ou espaces décorés dans un style bohème ou naturel. Une pièce décorative qui apporte caractère et authenticité.">
+                  <i class="bi bi-eye me-1"></i> VOIR
+                </button>
+                <button type="button" class="btn ajouter">
+                  <i class="bi bi-bag-plus me-1"></i> AJOUTER
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Produit 5 -->
+        <div class="col">
+          <div class="carte">
+            <span class="product-badge-tag">Textile Rare</span>
+            <img src="images/textilles/textile4.jpg" class="card-img-top" alt="Tissus Mudcloth Premium" />
+            <div class="card-body product-card">
+              <h5 class="product-title">Tissus Mudcloth Premium</h5>
+              <div class="product-price">
+                <span class="price">Prix:</span>
+                <span class="valeur">6 000 FC</span>
+              </div>
+              <div class="origine-row">
+                <span>ORIGINE:</span>
+                <img src="images/pays/nigeria.jpg" alt="Nigeria" class="flag" />
+              </div>
+              <div class="voir-ajouter">
+                <button type="button" class="btn voir"
+                  data-bs-content="Lot de tissus inspirés du mudcloth africain, avec motifs géométriques blancs soigneusement imprimés sur une base noire. Idéal pour la confection de vêtements, accessoires, décoration intérieure ou créations artisanales. Un style authentique, moderne et culturel qui valorise l’art textile africain.">
+                  <i class="bi bi-eye me-1"></i> VOIR
+                </button>
+                <button type="button" class="btn ajouter">
+                  <i class="bi bi-bag-plus me-1"></i> AJOUTER
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Produit 6 -->
+        <div class="col">
+          <div class="carte">
+            <span class="product-badge-tag">Imprimé Wax</span>
+            <img src="images/textilles/textile5.jpg" class="card-img-top" alt="Tissu Géométrique Tricolore" />
+            <div class="card-body product-card">
+              <h5 class="product-title">Tissu Géométrique Tricolore</h5>
+              <div class="product-price">
+                <span class="price">Prix:</span>
+                <span class="valeur">6 500 FC</span>
+              </div>
+              <div class="origine-row">
+                <span>ORIGINE:</span>
+                <img src="images/pays/guinnee.jpg" alt="Guinée" class="flag" />
+              </div>
+              <div class="voir-ajouter">
+                <button type="button" class="btn voir"
+                  data-bs-content="Tissu premium aux motifs géométriques modernes, mêlant noir profond, blanc éclatant et touches d’orange vif. Idéal pour la confection de vêtements stylés, accessoires tendance ou éléments de décoration intérieure. Un design audacieux qui apporte énergie, contraste et originalité.">
+                  <i class="bi bi-eye me-1"></i> VOIR
+                </button>
+                <button type="button" class="btn ajouter">
+                  <i class="bi bi-bag-plus me-1"></i> AJOUTER
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Produit 7 -->
+        <div class="col">
+          <div class="carte">
+            <span class="product-badge-tag">Édition Limitée</span>
+            <img src="images/decorations/decoration10.jpg" class="card-img-top" alt="Miroir en Tissu Wax" />
+            <div class="card-body product-card">
+              <h5 class="product-title">Miroir en Tissu Wax</h5>
+              <div class="product-price">
+                <span class="price">Prix:</span>
+                <span class="valeur">15 000 FC</span>
+              </div>
+              <div class="origine-row">
+                <span>ORIGINE:</span>
+                <img src="images/pays/cod'ivoire.jpg" alt="Côte d'Ivoire" class="flag" />
+              </div>
+              <div class="voir-ajouter">
+                <button type="button" class="btn voir"
+                  data-bs-content="Miroir décoratif entouré de tissu wax aux motifs vibrants et colorés. Une pièce artisanale qui apporte chaleur, originalité et identité africaine à n’importe quel intérieur. Idéal pour salons, chambres, bureaux ou espaces créatifs.">
+                  <i class="bi bi-eye me-1"></i> VOIR
+                </button>
+                <button type="button" class="btn ajouter">
+                  <i class="bi bi-bag-plus me-1"></i> AJOUTER
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Produit 8 -->
+        <div class="col">
+          <div class="carte">
+            <span class="product-badge-tag">Éclat Naturel</span>
+            <img src="images/cosmetique/cosmetique6.jpg" class="card-img-top" alt="Gloss Rose Shine" />
+            <div class="card-body product-card">
+              <h5 class="product-title">Gloss Rose Shine</h5>
+              <div class="product-price">
+                <span class="price">Prix:</span>
+                <span class="valeur">2 500 FC</span>
+              </div>
+              <div class="origine-row">
+                <span>ORIGINE:</span>
+                <img src="images/pays/ghana.jpg" alt="Ghana" class="flag" />
+              </div>
+              <div class="voir-ajouter">
+                <button type="button" class="btn voir"
+                  data-bs-content="Gloss rose à la texture douce et brillante, idéal pour sublimer les lèvres avec un effet lumineux et naturel. Formule crémeuse, confortable et hydratante, parfaite pour un look frais, glamour et quotidien.">
+                  <i class="bi bi-eye me-1"></i> VOIR
+                </button>
+                <button type="button" class="btn ajouter">
+                  <i class="bi bi-bag-plus me-1"></i> AJOUTER
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </main>
+
+  <!-- PIED DE PAGE (FOOTER) -->
+  <footer class="footer-artafrica" id="contact">
+    <div class="container">
+      <div class="row">
+        <!-- Liens Utiles -->
+        <div class="col-md-4 footer-section">
+          <h4 class="footer-title">Naviguer</h4>
+          <ul class="footer-links">
+            <li><a href="index.html"><i class="bi bi-chevron-right me-1 text-gold"></i> Accueil</a></li>
+            <li><a href="#catalogue"><i class="bi bi-chevron-right me-1 text-gold"></i> Nos Collections</a></li>
+            <li><a href="panier.html"><i class="bi bi-chevron-right me-1 text-gold"></i> Mon Panier</a></li>
+            <li><a href="propos.html"><i class="bi bi-chevron-right me-1 text-gold"></i> Notre Histoire</a></li>
+            <li><a href="contact.html"><i class="bi bi-chevron-right me-1 text-gold"></i> Contact & Support</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact & Reseaux -->
+        <div class="col-md-4 footer-section">
+          <h4 class="footer-title">Contactez-nous</h4>
+          <p><i class="bi bi-envelope-fill me-2 text-gold"></i> Email : contact@artafrica.com</p>
+          <p><i class="bi bi-telephone-fill me-2 text-gold"></i> Mobile : +221 77 650 60 77</p>
+          <p><i class="bi bi-geo-alt-fill me-2 text-gold"></i> Siège : Dakar, Sénégal</p>
+
+          <div class="footer-social">
+            <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+            <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="#" aria-label="WhatsApp"><i class="bi bi-whatsapp"></i></a>
+          </div>
+        </div>
+
+        <!-- Newsletter -->
+        <div class="col-md-4 footer-section">
+          <h4 class="footer-title">Newsletter Privilège</h4>
+          <p>Abonnez-vous pour recevoir en avant-première nos nouvelles créations artisanales et des offres exclusives.</p>
+          <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Merci pour votre inscription à la newsletter ArtAfrica !');">
+            <input type="email" placeholder="Votre adresse email" required>
+            <button type="submit" class="newsletter-btn">Rejoindre</button>
+          </form>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 ArtAfrica — L'Artisanat Africain d'Exception. Tous droits réservés.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="main.js"></script>
+</body>
+
+</html>

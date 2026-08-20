@@ -1,0 +1,362 @@
+<!doctype html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Accessoires & Bijoux — ArtAfrica</title>
+
+    <!-- Bootstrap 5.3.3 & Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <!-- EN-TÊTE & NAVIGATION -->
+    <header>
+        <nav class="navbar navbar-expand-lg">
+            <div class="container">
+                <a class="navbar-brand" href="index.html">
+                    <img src="images/slogan-logo/logo3.png" alt="ArtAfrica Logo" />
+                </a>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMain"
+                    aria-controls="navbarMain" aria-expanded="false" aria-label="Menu">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="navbarMain">
+                    <ul class="navbar-nav mx-auto mb-2 mb-lg-0 gap-2">
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html"><i class="bi bi-house-door"></i> Accueil</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link active dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                <i class="bi bi-grid-fill"></i> Catalogue
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="cosmetique.html"><i class="bi bi-flower1 me-2 text-gold"></i> Cosmétique Naturelle</a></li>
+                                <li><a class="dropdown-item active" href="accessoires.html"><i class="bi bi-gem me-2 text-gold"></i> Accessoires & Bijoux</a></li>
+                                <li><a class="dropdown-item" href="decorations.html"><i class="bi bi-lamp me-2 text-gold"></i> Décorations Intérieures</a></li>
+                                <li><a class="dropdown-item" href="texttile.html"><i class="bi bi-palette me-2 text-gold"></i> Textiles & Wax</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="propos.html"><i class="bi bi-info-circle"></i> À Propos</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="contact.html"><i class="bi bi-envelope"></i> Contact</a>
+                        </li>
+                    </ul>
+
+                    <div class="header-actions">
+                        <a href="panier.html" class="header-btn">
+                            <i class="bi bi-bag-check-fill text-gold fs-6"></i>
+                            <span>Panier</span>
+                            <span class="cart-badge">3</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+
+        <div class="search-container">
+            <form class="w-100 d-flex justify-content-center" role="search">
+                <input class="form-control search-bar" type="search" placeholder="Rechercher des bijoux, colliers, bracelets..." aria-label="Recherche" />
+                <button class="search-btn" type="submit"><i class="bi bi-search"></i> Chercher</button>
+            </form>
+        </div>
+    </header>
+
+    <main class="py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h1 class="font-serif text-gold display-4 fw-bold">ACCESSOIRES & BIJOUX</h1>
+                <p class="text-parchment fs-5 max-w-700 mx-auto">
+                    Complétez votre style avec des accessoires africains uniques, fabriqués avec savoir-faire et créativité.
+                </p>
+            </div>
+
+            <!-- Grille 4 Colonnes x 2 Lignes (8 Produits) -->
+            <div class="row row-cols-1 row-cols-sm-2 row-cols-md-4 g-4">
+
+                <!-- Article 1 -->
+                <div class="col">
+                    <div class="carte">
+                        <span class="product-badge-tag">Fait Main</span>
+                        <img src="images/accessoires/bijoux1.jpeg" class="card-img-top" alt="Collier Cauris Majestueux" />
+                        <div class="card-body product-card">
+                            <h5 class="product-title">Collier Cauris Majestueux</h5>
+                            <div class="product-price">
+                                <span class="price">Prix:</span>
+                                <span class="valeur">5 000 FC</span>
+                            </div>
+                            <div class="origine-row">
+                                <span>ORIGINE:</span>
+                                <img src="images/pays/senegal.jpg" alt="Sénégal" class="flag" />
+                            </div>
+                            <div class="voir-ajouter">
+                                <button type="button" class="btn voir"
+                                    data-bs-content="Collier artisanal en cauris, entièrement réalisé à la main. Composé de plusieurs rangées de coquillages soigneusement assemblés, il offre une allure majestueuse et traditionnelle.">
+                                    <i class="bi bi-eye me-1"></i> VOIR
+                                </button>
+                                <button type="button" class="btn ajouter">
+                                    <i class="bi bi-bag-plus me-1"></i> AJOUTER
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Article 2 -->
+                <div class="col">
+                    <div class="carte">
+                        <span class="product-badge-tag">Best Seller</span>
+                        <img src="images/accessoires/bijoux2.jpg" class="card-img-top" alt="Collier Royal Filigrane Or" />
+                        <div class="card-body product-card">
+                            <h5 class="product-title">Collier Royal Filigrane Or</h5>
+                            <div class="product-price">
+                                <span class="price">Prix:</span>
+                                <span class="valeur">15 000 FC</span>
+                            </div>
+                            <div class="origine-row">
+                                <span>ORIGINE:</span>
+                                <img src="images/pays/senegal.jpg" alt="Sénégal" class="flag" />
+                            </div>
+                            <div class="voir-ajouter">
+                                <button type="button" class="btn voir"
+                                    data-bs-content="Collier en or fin au design royal et traditionnel, composé de motifs circulaires sculptés avec une grande précision. Son style filigrané apporte une touche d’élégance.">
+                                    <i class="bi bi-eye me-1"></i> VOIR
+                                </button>
+                                <button type="button" class="btn ajouter">
+                                    <i class="bi bi-bag-plus me-1"></i> AJOUTER
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Article 3 -->
+                <div class="col">
+                    <div class="carte">
+                        <span class="product-badge-tag">Luxe</span>
+                        <img src="images/accessoires/bijoux3.jpg" class="card-img-top" alt="Parure Royale Dorée" />
+                        <div class="card-body product-card">
+                            <h5 class="product-title">Parure Royale Dorée</h5>
+                            <div class="product-price">
+                                <span class="price">Prix:</span>
+                                <span class="valeur">18 000 FC</span>
+                            </div>
+                            <div class="origine-row">
+                                <span>ORIGINE:</span>
+                                <img src="images/pays/algerie.jpg" alt="Algérie" class="flag" />
+                            </div>
+                            <div class="voir-ajouter">
+                                <button type="button" class="btn voir"
+                                    data-bs-content="Parure dorée artisanale composée d’un collier double rang orné de perles finement travaillées, d’un pendentif floral majestueux et de boucles d’oreilles assorties.">
+                                    <i class="bi bi-eye me-1"></i> VOIR
+                                </button>
+                                <button type="button" class="btn ajouter">
+                                    <i class="bi bi-bag-plus me-1"></i> AJOUTER
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Article 4 -->
+                <div class="col">
+                    <div class="carte">
+                        <span class="product-badge-tag">Ethnique</span>
+                        <img src="images/accessoires/bijoux4.jpg" class="card-img-top" alt="Bracelet Ethnique Cauris" />
+                        <div class="card-body product-card">
+                            <h5 class="product-title">Bracelet Ethnique Cauris</h5>
+                            <div class="product-price">
+                                <span class="price">Prix:</span>
+                                <span class="valeur">2 500 FC</span>
+                            </div>
+                            <div class="origine-row">
+                                <span>ORIGINE:</span>
+                                <img src="images/pays/niger.jpg" alt="Niger" class="flag" />
+                            </div>
+                            <div class="voir-ajouter">
+                                <button type="button" class="btn voir"
+                                    data-bs-content="Bracelet artisanal composé de perles en bois, perles noires, motifs sculptés et touches de couleurs rouge-jaune-vert, avec un cauris central.">
+                                    <i class="bi bi-eye me-1"></i> VOIR
+                                </button>
+                                <button type="button" class="btn ajouter">
+                                    <i class="bi bi-bag-plus me-1"></i> AJOUTER
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Article 5 -->
+                <div class="col">
+                    <div class="carte">
+                        <span class="product-badge-tag">Authentique</span>
+                        <img src="images/accessoires/bijoux5.jpg" class="card-img-top" alt="Collier Multirangs Tribal" />
+                        <div class="card-body product-card">
+                            <h5 class="product-title">Collier Multirangs Tribal</h5>
+                            <div class="product-price">
+                                <span class="price">Prix:</span>
+                                <span class="valeur">7 000 FC</span>
+                            </div>
+                            <div class="origine-row">
+                                <span>ORIGINE:</span>
+                                <img src="images/pays/guinnee.jpg" alt="Guinée" class="flag" />
+                            </div>
+                            <div class="voir-ajouter">
+                                <button type="button" class="btn voir"
+                                    data-bs-content="Collier multirangs tribal fabriqué avec des perles et pendentifs d'inspiration africaine traditionnelle.">
+                                    <i class="bi bi-eye me-1"></i> VOIR
+                                </button>
+                                <button type="button" class="btn ajouter">
+                                    <i class="bi bi-bag-plus me-1"></i> AJOUTER
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Article 6 -->
+                <div class="col">
+                    <div class="carte">
+                        <span class="product-badge-tag">Fait Main</span>
+                        <img src="images/accessoires/bijoux10.jpg" class="card-img-top" alt="Ensemble Nature Bois" />
+                        <div class="card-body product-card">
+                            <h5 class="product-title">Ensemble Nature Bois</h5>
+                            <div class="product-price">
+                                <span class="price">Prix:</span>
+                                <span class="valeur">8 000 FC</span>
+                            </div>
+                            <div class="origine-row">
+                                <span>ORIGINE:</span>
+                                <img src="images/pays/ghana.jpg" alt="Ghana" class="flag" />
+                            </div>
+                            <div class="voir-ajouter">
+                                <button type="button" class="btn voir"
+                                    data-bs-content="Ensemble de bijoux artisanaux en bois composé d’un collier multirang, d’un bracelet assorti et de grandes boucles rondes.">
+                                    <i class="bi bi-eye me-1"></i> VOIR
+                                </button>
+                                <button type="button" class="btn ajouter">
+                                    <i class="bi bi-bag-plus me-1"></i> AJOUTER
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Article 7 -->
+                <div class="col">
+                    <div class="carte">
+                        <span class="product-badge-tag">Coquillages Cowrie</span>
+                        <img src="images/accessoires/bijoux7.jpg" class="card-img-top" alt="Pendentif Soleil Doré" />
+                        <div class="card-body product-card">
+                            <h5 class="product-title">Bracelets de Cheville Bohème</h5>
+                            <div class="product-price">
+                                <span class="price">Prix:</span>
+                                <span class="valeur">1 250 FC</span>
+                            </div>
+                            <div class="origine-row">
+                                <span>ORIGINE:</span>
+                                <img src="images/pays/senegal.jpg" alt="Sénégal" class="flag" />
+                            </div>
+                            <div class="voir-ajouter">
+                                <button type="button" class="btn voir"
+                                    data-bs-content="Ces bracelets de cheville artisanaux sont composés de coquillages cowrie naturels, de perles blanches et de petites perles dorées soigneusement assemblées.">
+                                    <i class="bi bi-eye me-1"></i> VOIR
+                                </button>
+                                <button type="button" class="btn ajouter">
+                                    <i class="bi bi-bag-plus me-1"></i> AJOUTER
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Article 8 -->
+                <div class="col">
+                    <div class="carte">
+                        <span class="product-badge-tag">Parure Géométrique Tribal</span>
+                        <img src="images/accessoires/bijoux17.jpg" class="card-img-top" alt="Choker Cauris & Perles" />
+                        <div class="card-body product-card">
+                            <h5 class="product-title">Bague & Manchette </h5>
+                            <div class="product-price">
+                                <span class="price">Prix:</span>
+                                <span class="valeur">6 500 FC</span>
+                            </div>
+                            <div class="origine-row">
+                                <span>ORIGINE:</span>
+                                <img src="images/pays/cod'ivoire.jpg" alt="Côte d'Ivoire" class="flag" />
+                            </div>
+                            <div class="voir-ajouter">
+                                <button type="button" class="btn voir"
+                                    data-bs-content="Cette parure artisanale au design géométrique tribal combine modernité et identité culturelle.
+La bague circulaire et la manchette assortie présentent des motifs graphiques blancs et orange sur fond noir, créant un contraste fort et élégant.
+Fabriquées à la main, ces pièces sont idéales pour un look audacieux, ethnique ou contemporain.">
+                                    <i class="bi bi-eye me-1"></i> VOIR
+                                </button>
+                                <button type="button" class="btn ajouter">
+                                    <i class="bi bi-bag-plus me-1"></i> AJOUTER
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer-artafrica" id="contact">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 footer-section">
+                    <h4 class="footer-title">Naviguer</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html"><i class="bi bi-chevron-right me-1 text-gold"></i> Accueil</a></li>
+                        <li><a href="index.html#catalogue"><i class="bi bi-chevron-right me-1 text-gold"></i> Nos Collections</a></li>
+                        <li><a href="panier.html"><i class="bi bi-chevron-right me-1 text-gold"></i> Mon Panier</a></li>
+                        <li><a href="propos.html"><i class="bi bi-chevron-right me-1 text-gold"></i> Notre Histoire</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-md-4 footer-section">
+                    <h4 class="footer-title">Contactez-nous</h4>
+                    <p><i class="bi bi-envelope-fill me-2 text-gold"></i> Email : contact@artafrica.com</p>
+                    <p><i class="bi bi-telephone-fill me-2 text-gold"></i> Mobile : +221 77 650 60 77</p>
+                    <p><i class="bi bi-geo-alt-fill me-2 text-gold"></i> Siège : Dakar, Sénégal</p>
+
+                    <div class="footer-social">
+                        <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+                        <a href="#" aria-label="WhatsApp"><i class="bi bi-whatsapp"></i></a>
+                    </div>
+                </div>
+
+                <div class="col-md-4 footer-section">
+                    <h4 class="footer-title">Newsletter Privilège</h4>
+                    <p>Abonnez-vous pour recevoir en avant-première nos nouvelles créations artisanales et des offres exclusives.</p>
+                    <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Merci pour votre inscription à la newsletter ArtAfrica !');">
+                        <input type="email" placeholder="Votre adresse email" required>
+                        <button type="submit" class="newsletter-btn">Rejoindre</button>
+                    </form>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 ArtAfrica — L'Artisanat Africain d'Exception. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="main.js"></script>
+</body>
+
+</html>

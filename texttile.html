@@ -1,0 +1,376 @@
+<!doctype html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Textiles & Wax — ArtAfrica</title>
+
+    <!-- Bootstrap 5.3.3 & Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <!-- EN-TÊTE & NAVIGATION -->
+    <header>
+        <nav class="navbar navbar-expand-lg">
+            <div class="container">
+                <a class="navbar-brand" href="index.html">
+                    <img src="images/slogan-logo/logo3.png" alt="ArtAfrica Logo" />
+                    <span class="brand-text-logo">ART<span>AFRICA</span></span>
+                </a>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMain"
+                    aria-controls="navbarMain" aria-expanded="false" aria-label="Menu">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="navbarMain">
+                    <ul class="navbar-nav mx-auto mb-2 mb-lg-0 gap-2">
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html"><i class="bi bi-house-door"></i> Accueil</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link active dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                                aria-expanded="false">
+                                <i class="bi bi-grid-fill"></i> Catalogue
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="cosmetique.html"><i
+                                            class="bi bi-flower1 me-2 text-gold"></i> Cosmétique Naturelle</a></li>
+                                <li><a class="dropdown-item" href="accessoires.html"><i
+                                            class="bi bi-gem me-2 text-gold"></i> Accessoires & Bijoux</a></li>
+                                <li><a class="dropdown-item" href="decorations.html"><i
+                                            class="bi bi-lamp me-2 text-gold"></i> Décorations Intérieures</a></li>
+                                <li><a class="dropdown-item active" href="texttile.html"><i
+                                            class="bi bi-palette me-2 text-gold"></i> Textiles & Wax</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="propos.html"><i class="bi bi-info-circle"></i> À Propos</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="contact.html"><i class="bi bi-envelope"></i> Contact</a>
+                        </li>
+                    </ul>
+
+                    <div class="header-actions">
+                        <a href="panier.html" class="header-btn">
+                            <i class="bi bi-bag-check-fill text-gold fs-6"></i>
+                            <span>Panier</span>
+                            <span class="cart-badge">3</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+
+        <div class="search-container">
+            <form class="w-100 d-flex justify-content-center" role="search">
+                <input class="form-control search-bar" type="search"
+                    placeholder="Rechercher tissus wax, mudcloth, motifs tribaux..." aria-label="Recherche" />
+                <button class="search-btn" type="submit"><i class="bi bi-search"></i> Chercher</button>
+            </form>
+        </div>
+    </header>
+
+    <main class="py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h1 class="font-serif text-gold display-4 fw-bold">TEXTILES & WAX</h1>
+                <p class="text-parchment fs-5 max-w-700 mx-auto">
+                    Découvrez une collection raffinée de textiles africains où tradition et modernité se rencontrent.
+                    Des tissus d'exception conçus avec passion pour exprimer votre élégance.
+                </p>
+            </div>
+
+            <div class="row row-cols-1 row-cols-sm-2 row-cols-md-4 g-4">
+
+                <!-- Article 1 -->
+                <div class="col">
+                    <div class="carte">
+                        <span class="product-badge-tag">Tradition</span>
+                        <img src="images/textilles/textille1.jpg" class="card-img-top" alt="Tissu Wax Authentique" />
+                        <div class="card-body product-card">
+                            <h5 class="product-title">Tissu Wax Authentique</h5>
+                            <div class="product-price">
+                                <span class="price">Prix:</span>
+                                <span class="valeur">5 000 FC</span>
+                            </div>
+                            <div class="origine-row">
+                                <span>ORIGINE:</span>
+                                <img src="images/pays/senegal.jpg" alt="Sénégal" class="flag" />
+                            </div>
+                            <div class="voir-ajouter">
+                                <button type="button" class="btn voir"
+                                    data-bs-content="Tissu Wax de haute qualité aux couleurs éclatantes et motifs traditionnels africains. Idéal pour vêtements et création de pièces uniques.">
+                                    <i class="bi bi-eye me-1"></i> VOIR
+                                </button>
+                                <button type="button" class="btn ajouter">
+                                    <i class="bi bi-bag-plus me-1"></i> AJOUTER
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Article 2 -->
+                <div class="col">
+                    <div class="carte">
+                        <span class="product-badge-tag">Motif Safari</span>
+                        <img src="images/textilles/tetille2.jpg" class="card-img-top" alt="Tissu Léopard Safari" />
+                        <div class="card-body product-card">
+                            <h5 class="product-title">Tissu Léopard Safari</h5>
+                            <div class="product-price">
+                                <span class="price">Prix:</span>
+                                <span class="valeur">4 000 FC</span>
+                            </div>
+                            <div class="origine-row">
+                                <span>ORIGINE:</span>
+                                <img src="images/pays/senegal.jpg" alt="Sénégal" class="flag" />
+                            </div>
+                            <div class="voir-ajouter">
+                                <button type="button" class="btn voir"
+                                    data-bs-content="Tissu imprimé motifs léopard safari. Une texture douce et résistante pour une touche sauvage et élégante.">
+                                    <i class="bi bi-eye me-1"></i> VOIR
+                                </button>
+                                <button type="button" class="btn ajouter">
+                                    <i class="bi bi-bag-plus me-1"></i> AJOUTER
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Article 3 -->
+                <div class="col">
+                    <div class="carte">
+                        <span class="product-badge-tag">Fait Main</span>
+                        <img src="images/textilles/textile3.jpg" class="card-img-top" alt="Tissu Tribal Cauris" />
+                        <div class="card-body product-card">
+                            <h5 class="product-title">Tissu Tribal Cauris</h5>
+                            <div class="product-price">
+                                <span class="price">Prix:</span>
+                                <span class="valeur">4 000 FC</span>
+                            </div>
+                            <div class="origine-row">
+                                <span>ORIGINE:</span>
+                                <img src="images/pays/congo.jpg" alt="Congo" class="flag" />
+                            </div>
+                            <div class="voir-ajouter">
+                                <button type="button" class="btn voir"
+                                    data-bs-content="Tissu artisanal orné de symboles tribaux et motifs inspirés des coquillages cauris.">
+                                    <i class="bi bi-eye me-1"></i> VOIR
+                                </button>
+                                <button type="button" class="btn ajouter">
+                                    <i class="bi bi-bag-plus me-1"></i> AJOUTER
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Article 4 -->
+                <div class="col">
+                    <div class="carte">
+                        <span class="product-badge-tag">Noir & Blanc</span>
+                        <img src="images/textilles/textile4.jpg" class="card-img-top"
+                            alt="Collection Noir & Blanc Tribal" />
+                        <div class="card-body product-card">
+                            <h5 class="product-title">Collection Noir & Blanc Tribal</h5>
+                            <div class="product-price">
+                                <span class="price">Prix:</span>
+                                <span class="valeur">3 500 FC</span>
+                            </div>
+                            <div class="origine-row">
+                                <span>ORIGINE:</span>
+                                <img src="images/pays/niger.jpg" alt="Niger" class="flag" />
+                            </div>
+                            <div class="voir-ajouter">
+                                <button type="button" class="btn voir"
+                                    data-bs-content="Elegante toile tribale imprimée en contraste noir et blanc, idéale pour décoration ou confection vestimentaire.">
+                                    <i class="bi bi-eye me-1"></i> VOIR
+                                </button>
+                                <button type="button" class="btn ajouter">
+                                    <i class="bi bi-bag-plus me-1"></i> AJOUTER
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Article 5 -->
+                <div class="col">
+                    <div class="carte">
+                        <span class="product-badge-tag">Design Moderne</span>
+                        <img src="images/textilles/textile5.jpg" class="card-img-top"
+                            alt="Tissu Géométrique Tricolore" />
+                        <div class="card-body product-card">
+                            <h5 class="product-title">Tissu Géométrique Tricolore</h5>
+                            <div class="product-price">
+                                <span class="price">Prix:</span>
+                                <span class="valeur">6 500 FC</span>
+                            </div>
+                            <div class="origine-row">
+                                <span>ORIGINE:</span>
+                                <img src="images/pays/senegal.jpg" alt="Guinée" class="flag" />
+                            </div>
+                            <div class="voir-ajouter">
+                                <button type="button" class="btn voir"
+                                    data-bs-content="Tissu premium aux motifs géométriques modernes, mêlant noir profond, blanc éclatant et touches d’orange vif.">
+                                    <i class="bi bi-eye me-1"></i> VOIR
+                                </button>
+                                <button type="button" class="btn ajouter">
+                                    <i class="bi bi-bag-plus me-1"></i> AJOUTER
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Article 6 -->
+                <div class="col">
+                    <div class="carte">
+                        <span class="product-badge-tag">Tissu Carreaux Premium</span>
+                        <img src="images/textilles/textile8.jpg" class="card-img-top"
+                            alt="Tissu Géométrique Tricolore" />
+                        <div class="card-body product-card">
+                            <h5 class="product-title">Jaune Moutarde</h5>
+                            <div class="product-price">
+                                <span class="price">Prix:</span>
+                                <span class="valeur">2 000 FC</span>
+                            </div>
+                            <div class="origine-row">
+                                <span>ORIGINE:</span>
+                                <img src="images/pays/congo.jpg" alt="Guinée" class="flag" />
+                            </div>
+                            <div class="voir-ajouter">
+                                <button type="button" class="btn voir"
+                                    data-bs-content="Ce tissu à carreaux premium présente un motif géométrique élégant mêlant jaune moutarde, bleu marine et touches de blanc.">
+                                    <i class="bi bi-eye me-1"></i> VOIR
+                                </button>
+                                <button type="button" class="btn ajouter">
+                                    <i class="bi bi-bag-plus me-1"></i> AJOUTER
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Article 7 -->
+                <div class="col">
+                    <div class="carte">
+                        <span class="product-badge-tag">Tissu Tie‑Dye Premium</span>
+                        <img src="images/textilles/textile14.jpg" class="card-img-top"
+                            alt="Tissu Géométrique Tricolore" />
+                        <div class="card-body product-card">
+                            <h5 class="product-title">Orange & Bleu‑Vert Marbré</h5>
+                            <div class="product-price">
+                                <span class="price">Prix:</span>
+                                <span class="valeur">4 500 FC</span>
+                            </div>
+                            <div class="origine-row">
+                                <span>ORIGINE:</span>
+                                <img src="images/pays/guinnee.jpg" alt="Guinée" class="flag" />
+                            </div>
+                            <div class="voir-ajouter">
+                                <button type="button" class="btn voir"
+                                    data-bs-content="Ce tissu artisanal tie‑dye présente un motif marbré vibrant mêlant orange intense et bleu‑vert profond.">
+                                    <i class="bi bi-eye me-1"></i> VOIR
+                                </button>
+                                <button type="button" class="btn ajouter">
+                                    <i class="bi bi-bag-plus me-1"></i> AJOUTER
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Article 8 -->
+                <div class="col">
+                    <div class="carte">
+                        <span class="product-badge-tag">Tissus Africains Bogolan</span>
+                        <img src="images/textilles/textile7.jpg" class="card-img-top"
+                            alt="Tissu Géométrique Tricolore" />
+                        <div class="card-body product-card">
+                            <h5 class="product-title">Motifs Géométriques Noir</h5>
+                            <div class="product-price">
+                                <span class="price">Prix:</span>
+                                <span class="valeur">2 600 FC</span>
+                            </div>
+                            <div class="origine-row">
+                                <span>ORIGINE:</span>
+                                <img src="images/pays/guinnee.jpg" alt="Guinée" class="flag" />
+                            </div>
+                            <div class="voir-ajouter">
+                                <button type="button" class="btn voir"
+                                    data-bs-content="Ces tissus africains de style bogolan présentent des motifs géométriques blancs sur fond noir, inspirés des designs traditionnels d’Afrique de l’Ouest.">
+                                    <i class="bi bi-eye me-1"></i> VOIR
+                                </button>
+                                <button type="button" class="btn ajouter">
+                                    <i class="bi bi-bag-plus me-1"></i> AJOUTER
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer-artafrica" id="contact">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 footer-section">
+                    <h4 class="footer-title">Naviguer</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html"><i class="bi bi-chevron-right me-1 text-gold"></i> Accueil</a></li>
+                        <li><a href="index.html#catalogue"><i class="bi bi-chevron-right me-1 text-gold"></i> Nos
+                                Collections</a></li>
+                        <li><a href="panier.html"><i class="bi bi-chevron-right me-1 text-gold"></i> Mon Panier</a></li>
+                        <li><a href="propos.html"><i class="bi bi-chevron-right me-1 text-gold"></i> Notre Histoire</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="col-md-4 footer-section">
+                    <h4 class="footer-title">Contactez-nous</h4>
+                    <p><i class="bi bi-envelope-fill me-2 text-gold"></i> Email : contact@artafrica.com</p>
+                    <p><i class="bi bi-telephone-fill me-2 text-gold"></i> Mobile : +221 77 650 60 77</p>
+                    <p><i class="bi bi-geo-alt-fill me-2 text-gold"></i> Siège : Dakar, Sénégal</p>
+
+                    <div class="footer-social">
+                        <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+                        <a href="#" aria-label="WhatsApp"><i class="bi bi-whatsapp"></i></a>
+                    </div>
+                </div>
+
+                <div class="col-md-4 footer-section">
+                    <h4 class="footer-title">Newsletter Privilège</h4>
+                    <p>Abonnez-vous pour recevoir en avant-première nos nouvelles créations artisanales et des offres
+                        exclusives.</p>
+                    <form class="newsletter-form"
+                        onsubmit="event.preventDefault(); alert('Merci pour votre inscription à la newsletter ArtAfrica !');">
+                        <input type="email" placeholder="Votre adresse email" required>
+                        <button type="submit" class="newsletter-btn">Rejoindre</button>
+                    </form>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 ArtAfrica — L'Artisanat Africain d'Exception. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="main.js"></script>
+</body>
+
+</html>
